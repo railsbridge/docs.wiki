@@ -77,7 +77,7 @@ If a potential host demands a minimum bar tab or rental fee, go elsewhere! Plent
 ###  <a name="trainteachers"/>Train the teachers
 Set up a teacher training. This often happens during the week of the workshop. If you can't get a separate evening, you can do it during the Installfest, but try to get extra volunteers if you do that. Don't want to leave the student high and dry while teachers discuss best practices. 
 
-Take a look at the teacher training slides, which live at [http://curriculum.railsbridge.org/workshop/teacher_training](http://curriculum.railsbridge.org/workshop/teacher_training). Edit them as appropriate here: [https://github.com/railsbridge/workshop/blob/master/teachers/teacher_training.md](https://github.com/railsbridge/workshop/blob/master/teachers/teacher_training.md). 
+Take a look at the teacher training slides, which live at [http://docs.railsbridge.org/workshop/more_teacher_training#railsbridge_teacher_training](http://docs.railsbridge.org/workshop/more_teacher_training#railsbridge_teacher_training). Edit them as appropriate here: [https://github.com/railsbridge/workshop/blob/master/teachers/teacher_training.md](https://github.com/railsbridge/workshop/blob/master/teachers/teacher_training.md). 
 
 ### <a name="communicate"/>Communicate with everyone
 A few of the things you'll do:
