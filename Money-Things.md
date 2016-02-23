@@ -41,7 +41,7 @@ Here are some figures from a previous workshop to give you an idea of how much t
 
 RailsBridge is a project of Bridge Foundry, which is part of School Factory, a 501(c)(3) organization. This means that we can accept tax-deductible donations.
 
-If your donor would like to be invoiced for their tax-deductible donation, you can request it using [these instructions](https://atrium.schoolfactory.org/bridgefoundry/node/108426).
+If your donor would like to be invoiced for their tax-deductible donation, you can request it using [these instructions](https://github.com/bridgefoundry/operations/blob/master/using-funds/working-with-vendors.md).
 
 ### Donations via Check
 
@@ -58,12 +58,12 @@ Please have them include the city of your chapter in the memo line.
 
 ### Workshop Grants
 
-Bridge Foundry is committed to providing support to chapters to hold workshops and grow their community. Fundraising helps build community, but when it's not enough to cover the expenses, you may apply for a grant with [these instructions](https://atrium.schoolfactory.org/bridgefoundry/node/110769).
+Bridge Foundry is committed to providing support to chapters to hold workshops and grow their community. Fundraising helps build community, but when it's not enough to cover the expenses, you may apply for a grant with [these instructions](https://github.com/bridgefoundry/operations/blob/master/financial-support/workshop-grant-applications.md).
 
 ### Reimbursement
 
-If you've fundraised, you can be reimbursed for the workshop expenses by following the instructions [here](https://atrium.schoolfactory.org/bridgefoundry/node/108690).
+If you've fundraised, you can be reimbursed for the workshop expenses by following the instructions [here](https://github.com/bridgefoundry/operations/blob/master/using-funds/expense-report.md).
 
 ### Accepting Chapter-Specific Donations via PayPal
 
-Any chapter can use a customized PayPal button that automatically earmarks donations to their chapter specifically. Instructions for getting a customized button live [here] (https://atrium.schoolfactory.org/bridgefoundry/node/110767).
+Any chapter can use a customized PayPal button that automatically earmarks donations to their chapter specifically. Instructions for getting a customized button live [here] (https://github.com/bridgefoundry/operations/blob/master/sponsorship/paypal-donations.md).
