@@ -10,6 +10,10 @@ If you are planning a big workshop (40-100+ students), you'll probably need to d
 
 The [[Workshop Planning Timeline]] is a good place to start; it's divided into sections before, during, and after the workshop. There are *a lot* of individual tasks, so we recommend organizing in a team.
 
+#### Need help figuring out how to fund a workshop?
+
+Check out the [Money Things](../Money-Things) page to see how we can help!
+
 #### Help us make this better! :dancers: 
 
 This cookbook was originally written for people organizing workshops in San Francisco, so there are some places where we incorrectly assume where you are planning a workshop. Please help us by updating those sections, or leaving comments like (SF-only) if there are places where we say things that are only applicable in SF.
