@@ -47,12 +47,10 @@ If your donor would like to be invoiced for their tax-deductible donation, you c
 
 If a donor wants to send a check, it can be sent to:
   
-RailsBridge
-c/o School Factory  
-Shops of the Grand Ave  
-Plankinton Building  
-161 W Wisconsin Ave, #2  
-Milwaukee, WI 53203
+RailsBridge [City Name]
+c/o Bridge Foundry
+606 E Juneau Ave #511398
+Milwaukee, WI 53202
 
 Please have them include the city of your chapter in the memo line.
 
