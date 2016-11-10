@@ -39,29 +39,10 @@ Here are some figures from a previous workshop to give you an idea of how much t
 
 ## The Role of Bridge Foundry
 
-RailsBridge is a project of Bridge Foundry, which is part of School Factory, a 501(c)(3) organization. This means that we can accept tax-deductible donations.
+RailsBridge is a project of Bridge Foundry, which is part of School Factory, a 501(c)(3) organization. This means that we can accept tax-deductible donations. They help us manage the finances for all chapters, as well as other Bridge organizations.
 
-If your donor would like to be invoiced for their tax-deductible donation, you can request it using [these instructions](https://github.com/bridgefoundry/operations/blob/master/using-funds/working-with-vendors.md).
+Information about how to request invoices, pay for expenses, and more can be found in their [documentation].
 
-### Donations via Check
+**IMPORTANT NOTE:** Please do NOT contact the Bridge Foundry team directly unless you've spoken with the RailsBridge Finance Team and they've given you the introduction previously.
 
-If a donor wants to send a check, it can be sent to:
-  
-RailsBridge [City Name]
-c/o Bridge Foundry
-606 E Juneau Ave #511398
-Milwaukee, WI 53202
-
-Please have them include the city of your chapter in the memo line.
-
-### Workshop Grants
-
-Bridge Foundry is committed to providing support to chapters to hold workshops and grow their community. Fundraising helps build community, but when it's not enough to cover the expenses, you may apply for a grant with [these instructions](https://github.com/bridgefoundry/operations/blob/master/financial-support/workshop-grant-applications.md).
-
-### Reimbursement
-
-If you've fundraised, you can be reimbursed for the workshop expenses by following the instructions [here](https://github.com/bridgefoundry/operations/blob/master/using-funds/expense-report.md).
-
-### Accepting Chapter-Specific Donations via PayPal
-
-Any chapter can use a customized PayPal button that automatically earmarks donations to their chapter specifically. Instructions for getting a customized button live [here] (https://github.com/bridgefoundry/operations/blob/master/sponsorship/paypal-donations.md).
+[documentation]: https://github.com/bridgefoundry/operations
