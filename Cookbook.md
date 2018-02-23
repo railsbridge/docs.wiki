@@ -12,7 +12,7 @@ The [[Workshop Planning Timeline]] is a good place to start; it's divided into s
 
 #### Need help figuring out how to fund a workshop?
 
-Check out the [Money Things](../Money-Things) page to see how we can help!
+Check out the [Money Things](../wiki/Money-Things) page to see how we can help!
 
 #### Help us make this better! :dancers: 
 
